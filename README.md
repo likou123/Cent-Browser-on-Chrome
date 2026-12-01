@@ -17,6 +17,11 @@
 <https://raw.githubusercontent.com/likou123/super-drag/main/super-drag.user.js>
 ，Tampermonkey 会弹出安装页，点「安装」。
 
+国内直连 `raw.githubusercontent.com` 经常被阻断，打不开就换镜像（内容相同）：
+
+- <https://fastly.jsdelivr.net/gh/likou123/super-drag@main/super-drag.user.js>
+- <https://gh-proxy.com/https://raw.githubusercontent.com/likou123/super-drag/main/super-drag.user.js>
+
 也可以下载本仓库后，在「实用工具 → 从文件导入」里选 `super-drag.user.js`，或直接把文件拖进浏览器窗口。
 
 **验收**：任意网页按住链接往右拖，应出现「→ 在后台新标签打开」的跟随提示条，松手后新标签打开；按 Esc 取消。
